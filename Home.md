@@ -1,30 +1,18 @@
 # Aq+ Gamepad
 by Sean P. Harrington
-sph@1stage.com
-aquarius.1stage.com
+* [sph@1stage.com](mailto:sph@1stage.com)
+* [aquarius.1stage.com](https://aquarius.1stage.com)
 
-Updated 26 Feb 2025
+_Updated 26 Feb 2025_
 
 ***
 
 ## Overview:
-The Aq+ Gamepad is a modern game controller for Aquarius and Aquarius+ 8-bit Z80-based 
-computers. It features either wired (Mini/Micro/MX expander required for original Aquarius)
-or wireless (Aquarius+) connectivity, and emulates the original Aquarius hand controller in
-a form-factor that is more comfortable and fun to use.
+The **Aq+ Gamepad** is a modern game controller for **Aquarius** and **Aquarius+** 8-bit Z80-based computers. It features either wired (Mini/Micro/MX expander required for original **Aquarius**) or wireless (**Aquarius+**) connectivity, and emulates the original **Aquarius Hand Controller** in a form-factor that is more comfortable and fun to use.
 
-The system was developed using an ESP32-S3-DevKitC module as the microcontroller and BLE 
-(Bluetooth Low Energy) as the wireless solution. It is configured using the Arduino Core, 
-and uses the "ESP32-S3-Box" board profile. Additionally, BLE connectivity is coded using 
-the ESP32-BLE-Gamepad library, which itself relies on the NimBLE-Arduino library. The RGB 
-LED serves as a system status indicator and uses the Adafruit NeoPixel library. All libraries 
-can be loaded through the Arduino Library Manager. The system also features a LiPo 
-(lithium polymer) battery, with smart charging.
+The system was developed using an ESP32-S3-DevKitC module as the microcontroller and BLE (Bluetooth Low Energy) as the wireless solution. It is configured using the Arduino Core, and uses the "ESP32-S3-Box" board profile. Additionally, BLE connectivity is coded using the ESP32-BLE-Gamepad  library, which itself relies on the NimBLE-Arduino library. The RGB LED serves as a system status indicator and uses the Adafruit NeoPixel library. All libraries can be loaded through the Arduino Library Manager. The system also features a LiPo (lithium polymer) battery, with smart charging.
 
-The system uses the Preferences library to save in non-volatile storage (NVS) the settings
-specific to the individual device, such as X, Y, & battery trim settings, serial number,
-unit name, etc. These settings will get removed if the Tools > Erase All Flash Before Sketch
-Upload option is enabled. So ensure that it is shown as DISABLED.
+The system uses the Preferences library to save in non-volatile storage (NVS) the settings specific to the individual device, such as X, Y, & battery trim settings, serial number, unit name, etc. These settings will get removed if the Tools > Erase All Flash Before Sketch Upload option is enabled. So ensure that it is shown as DISABLED.
 
 ## Features:
 * Quick pairing with Aquarius+ systems - [**How To Pair and Connect**](Pairing-and-Connecting)
@@ -47,7 +35,7 @@ Upload option is enabled. So ensure that it is shown as DISABLED.
 * **0.3.0, 22 FEB 2025**
   * Incorporated Preferences for NVS data, and removed SettingsManagerESP32 
   * Added toggle between [Analog Thumb and DPAD/HAT](Toggle-DPAD)
-* ** 0.2.2, 21 FEB 2025**
+* **0.2.2, 21 FEB 2025**
   * Fixed XY dead zone issues
   * Commented legacy code
   * Turned all main loop processes into funtions
@@ -61,7 +49,7 @@ Upload option is enabled. So ensure that it is shown as DISABLED.
 * **0.1.8, 30 NOV 2024**
   * Remapped GPIO pin assignments after PCB rework
 * **0.1.7, 19 NOV 2024**
-  * Added SettingsManagerESP32 to save persistent variables
+  * Added SettingsManagerESP32 to save persistent variables (changed to Preferences library)
 * **0.1.6, 17 NOV 2024**
   * Added battery divider sense pin
 * **0.1.5, 17 NOV 2024**
